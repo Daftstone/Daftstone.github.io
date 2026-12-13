@@ -3,7 +3,8 @@
     "id": "p26",
     "title": "Multi-Level Contextual Token Relation Modeling for Machine-Generated Text Detection",
     "authors": "Chenwang Wu, Yiu-ming Cheung, Bo Han, Shuhai Zhang, Defu Lian",
-    "venue": "IEEE TPAMI (accepted)",
+    "venue": "IEEE TPAMI (Early Access)",
+    "paper": "https://doi.org/10.1109/TPAMI.2026.3759230",
     "topics": [
       "detection",
       "trustworthy"

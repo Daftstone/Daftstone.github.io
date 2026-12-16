@@ -1,5 +1,28 @@
 [
   {
+    "id": "p27",
+    "title": "Hidden Human-Like Nature of Machine-Generated Texts: Theory and Detection Enhancement",
+    "authors": "Chenwang Wu, Yiu-ming Cheung, Bo Han, Defu Lian",
+    "venue": "IEEE TPAMI (Accepted, 2026)",
+    "status": "accepted",
+    "accepted_date": "2026-12-15",
+    "topics": [
+      "detection",
+      "trustworthy"
+    ],
+    "paper": "https://arxiv.org/abs/2605.23190",
+    "preprint": "https://arxiv.org/abs/2605.23190",
+    "pdf": "https://arxiv.org/pdf/2605.23190",
+    "code": "https://github.com/Daftstone/MGTD",
+    "metadata_source": "https://arxiv.org/abs/2605.23190",
+    "thumbnail": "images/publications/p27.webp",
+    "figure_type": "paper",
+    "figure_caption": "Stacked detection enhancement: filtering human-like spans before final detection",
+    "figure_source": "https://arxiv.org/pdf/2605.23190#page=5",
+    "figure_number": "Figure 2",
+    "figure_page": 5
+  },
+  {
     "id": "p26",
     "title": "Multi-Level Contextual Token Relation Modeling for Machine-Generated Text Detection",
     "authors": "Chenwang Wu, Yiu-ming Cheung, Bo Han, Shuhai Zhang, Defu Lian",

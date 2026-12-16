@@ -2,10 +2,13 @@
 
 All listed Paper links identify the actual work. DOI records were matched by normalized title and Chenwang Wu in the author list; ICLR, NeurIPS, PMLR and workshop exceptions use their official records. Paper links are landing pages, not a promise of open full text.
 
-p26 is accepted at IEEE TPAMI; until the formal version is published, the entry intentionally omits Paper, PDF, and Scholar links. Its figure source uses the arXiv version. Original thumbnails are crops from the source papers or their author preprints. Cropping removes surrounding text and whitespace; it does not alter plot data or diagram contents. Concept sketches are newly drawn SVG summaries of titles or abstracts and are explicitly labeled in the UI. They do not claim to reproduce the original framework.
+p26 retains its existing IEEE TPAMI Early Access status and DOI. p27 was accepted at IEEE TPAMI on 15 December 2026, according to the acceptance notice supplied by the author; its Paper/PDF links point to the public arXiv preprint, not a claimed final journal version. Its title and author order were checked against the preprint, and its code repository README explicitly names this work. No DOI, volume, issue, or pages have been invented for p27. The private acceptance screenshot is not included in the repository.
+
+Original thumbnails are crops from the source papers or their author preprints. Cropping removes surrounding text and whitespace; it does not alter plot data or diagram contents. Concept sketches are newly drawn SVG summaries of titles or abstracts and are explicitly labeled in the UI. They do not claim to reproduce the original framework.
 
 | ID | Work | Thumbnail | Figure source / basis | Crop bounds in PDF points |
 | --- | --- | --- | --- | --- |
+| p27 | Hidden Human-Like Nature of Machine-Generated Texts: Theory and Detection Enhancement | Original figure | https://arxiv.org/pdf/2605.23190#page=5 ; code: https://github.com/Daftstone/MGTD | (60, 55, 551, 222) |
 | p26 | Multi-Level Contextual Token Relation Modeling for Machine-Generated Text Detection | Original figure | https://arxiv.org/pdf/2605.16107#page=6 | (61, 56, 547, 254) |
 | p01 | Beyond Raw Detection Scores: Markov-Informed Calibration for Boosting Machine-Generated Text Detection | Original figure | https://proceedings.iclr.cc/paper_files/paper/2026/file/50b4eb974283cf1a7a60980ed06cf1be-Paper-Conference.pdf#page=2 | (266, 302, 506, 397) |
 | p02 | Advancing Machine-Generated Text Detection from an Easy to Hard Supervision Perspective | Original figure | https://proceedings.neurips.cc/paper_files/paper/2025/file/dce5d66bf88b7b7d0f11fbd9c9f16620-Paper-Conference.pdf#page=4 | (108, 71, 506, 188) |
